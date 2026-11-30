@@ -20,6 +20,7 @@ class Solution {
                 }
                 
             }
+        //remove the last only when digits are not removed...
         while(!st.isEmpty()&&rem<k){
             st.pop();
             rem++;
@@ -33,7 +34,7 @@ class Solution {
         String str=sb.reverse().toString();
         String ans="";
         for(int i=0;i<str.length();i++){
-            char ch=str.charAt(i);
+            char ch=str.charAt(i);//this is for removing the first zeros..
             if(ans.isEmpty()&&ch=='0'){
                 continue;
             }
