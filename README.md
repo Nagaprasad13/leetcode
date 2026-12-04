@@ -127,6 +127,7 @@ problems solved in leetcode
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/Nagaprasad13/leetcode/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 | [2105-watering-plants-ii](https://github.com/Nagaprasad13/leetcode/tree/master/2105-watering-plants-ii) |
 | [2126-destroying-asteroids](https://github.com/Nagaprasad13/leetcode/tree/master/2126-destroying-asteroids) |
+| [2401-longest-nice-subarray](https://github.com/Nagaprasad13/leetcode/tree/master/2401-longest-nice-subarray) |
 | [2420-find-all-good-indices](https://github.com/Nagaprasad13/leetcode/tree/master/2420-find-all-good-indices) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Nagaprasad13/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Nagaprasad13/leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
@@ -158,6 +159,7 @@ problems solved in leetcode
 | [0658-find-k-closest-elements](https://github.com/Nagaprasad13/leetcode/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/Nagaprasad13/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Nagaprasad13/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+| [2401-longest-nice-subarray](https://github.com/Nagaprasad13/leetcode/tree/master/2401-longest-nice-subarray) |
 | [2747-count-zero-request-servers](https://github.com/Nagaprasad13/leetcode/tree/master/2747-count-zero-request-servers) |
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/Nagaprasad13/leetcode/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
 ## Counting
@@ -375,6 +377,7 @@ problems solved in leetcode
 | ------- |
 | [0078-subsets](https://github.com/Nagaprasad13/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Nagaprasad13/leetcode/tree/master/0090-subsets-ii) |
+| [2401-longest-nice-subarray](https://github.com/Nagaprasad13/leetcode/tree/master/2401-longest-nice-subarray) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
