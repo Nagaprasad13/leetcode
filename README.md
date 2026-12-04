@@ -25,6 +25,7 @@ problems solved in leetcode
 | [2105-watering-plants-ii](https://github.com/Nagaprasad13/leetcode/tree/master/2105-watering-plants-ii) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Nagaprasad13/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2938-separate-black-and-white-balls](https://github.com/Nagaprasad13/leetcode/tree/master/2938-separate-black-and-white-balls) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Nagaprasad13/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Nagaprasad13/leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## String
 |  |
@@ -53,6 +54,7 @@ problems solved in leetcode
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/Nagaprasad13/leetcode/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2390-removing-stars-from-a-string](https://github.com/Nagaprasad13/leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2938-separate-black-and-white-balls](https://github.com/Nagaprasad13/leetcode/tree/master/2938-separate-black-and-white-balls) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Nagaprasad13/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
