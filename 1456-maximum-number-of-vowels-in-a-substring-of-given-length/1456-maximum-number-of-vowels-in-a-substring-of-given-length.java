@@ -10,7 +10,6 @@ class Solution {
             }
         }
         max=cnt;
-        System.out.println(max);
         int left=0;
         for(int right=k;right<s.length();right++){
             char ch=s.charAt(right);
@@ -22,7 +21,6 @@ class Solution {
                 cnt--;
             }
             max=Math.max(cnt,max);
-            System.out.println(max);
         }
         return max;
     }
