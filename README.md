@@ -110,6 +110,7 @@ problems solved in leetcode
 | [0376-wiggle-subsequence](https://github.com/Nagaprasad13/leetcode/tree/master/0376-wiggle-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/Nagaprasad13/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/Nagaprasad13/leetcode/tree/master/0455-assign-cookies) |
+| [0456-132-pattern](https://github.com/Nagaprasad13/leetcode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Nagaprasad13/leetcode/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/Nagaprasad13/leetcode/tree/master/0500-keyboard-row) |
 | [0503-next-greater-element-ii](https://github.com/Nagaprasad13/leetcode/tree/master/0503-next-greater-element-ii) |
@@ -206,6 +207,7 @@ problems solved in leetcode
 ## Binary Search
 |  |
 | ------- |
+| [0456-132-pattern](https://github.com/Nagaprasad13/leetcode/tree/master/0456-132-pattern) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Nagaprasad13/leetcode/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Nagaprasad13/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0658-find-k-closest-elements](https://github.com/Nagaprasad13/leetcode/tree/master/0658-find-k-closest-elements) |
@@ -297,6 +299,7 @@ problems solved in leetcode
 | [0232-implement-queue-using-stacks](https://github.com/Nagaprasad13/leetcode/tree/master/0232-implement-queue-using-stacks) |
 | [0394-decode-string](https://github.com/Nagaprasad13/leetcode/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Nagaprasad13/leetcode/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/Nagaprasad13/leetcode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Nagaprasad13/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Nagaprasad13/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Nagaprasad13/leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -338,6 +341,7 @@ problems solved in leetcode
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Nagaprasad13/leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/Nagaprasad13/leetcode/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/Nagaprasad13/leetcode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/Nagaprasad13/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Nagaprasad13/leetcode/tree/master/0503-next-greater-element-ii) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Nagaprasad13/leetcode/tree/master/0581-shortest-unsorted-continuous-subarray) |
@@ -408,4 +412,8 @@ problems solved in leetcode
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Nagaprasad13/leetcode/tree/master/0523-continuous-subarray-sum) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/Nagaprasad13/leetcode/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
