@@ -132,6 +132,7 @@ problems solved in leetcode
 | [0942-di-string-match](https://github.com/Nagaprasad13/leetcode/tree/master/0942-di-string-match) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Nagaprasad13/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
 | [0994-rotting-oranges](https://github.com/Nagaprasad13/leetcode/tree/master/0994-rotting-oranges) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/Nagaprasad13/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1029-two-city-scheduling](https://github.com/Nagaprasad13/leetcode/tree/master/1029-two-city-scheduling) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Nagaprasad13/leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Nagaprasad13/leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -219,6 +220,7 @@ problems solved in leetcode
 | [0658-find-k-closest-elements](https://github.com/Nagaprasad13/leetcode/tree/master/0658-find-k-closest-elements) |
 | [0713-subarray-product-less-than-k](https://github.com/Nagaprasad13/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/Nagaprasad13/leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1011-capacity-to-ship-packages-within-d-days](https://github.com/Nagaprasad13/leetcode/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Nagaprasad13/leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 ## Greedy
 |  |
