@@ -142,6 +142,7 @@ problems solved in leetcode
 | [2090-k-radius-subarray-averages](https://github.com/Nagaprasad13/leetcode/tree/master/2090-k-radius-subarray-averages) |
 | [2105-watering-plants-ii](https://github.com/Nagaprasad13/leetcode/tree/master/2105-watering-plants-ii) |
 | [2126-destroying-asteroids](https://github.com/Nagaprasad13/leetcode/tree/master/2126-destroying-asteroids) |
+| [2256-minimum-average-difference](https://github.com/Nagaprasad13/leetcode/tree/master/2256-minimum-average-difference) |
 | [2401-longest-nice-subarray](https://github.com/Nagaprasad13/leetcode/tree/master/2401-longest-nice-subarray) |
 | [2420-find-all-good-indices](https://github.com/Nagaprasad13/leetcode/tree/master/2420-find-all-good-indices) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Nagaprasad13/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
@@ -282,6 +283,7 @@ problems solved in leetcode
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Nagaprasad13/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/Nagaprasad13/leetcode/tree/master/0713-subarray-product-less-than-k) |
+| [2256-minimum-average-difference](https://github.com/Nagaprasad13/leetcode/tree/master/2256-minimum-average-difference) |
 | [2420-find-all-good-indices](https://github.com/Nagaprasad13/leetcode/tree/master/2420-find-all-good-indices) |
 ## Simulation
 |  |
