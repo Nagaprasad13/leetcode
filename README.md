@@ -161,6 +161,7 @@ problems solved in leetcode
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Nagaprasad13/leetcode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1929-concatenation-of-array](https://github.com/Nagaprasad13/leetcode/tree/master/1929-concatenation-of-array) |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/Nagaprasad13/leetcode/tree/master/1996-the-number-of-weak-characters-in-the-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Nagaprasad13/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2090-k-radius-subarray-averages](https://github.com/Nagaprasad13/leetcode/tree/master/2090-k-radius-subarray-averages) |
 | [2105-watering-plants-ii](https://github.com/Nagaprasad13/leetcode/tree/master/2105-watering-plants-ii) |
 | [2126-destroying-asteroids](https://github.com/Nagaprasad13/leetcode/tree/master/2126-destroying-asteroids) |
@@ -334,6 +335,7 @@ problems solved in leetcode
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Nagaprasad13/leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Nagaprasad13/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/Nagaprasad13/leetcode/tree/master/1929-concatenation-of-array) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Nagaprasad13/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2105-watering-plants-ii](https://github.com/Nagaprasad13/leetcode/tree/master/2105-watering-plants-ii) |
 | [2390-removing-stars-from-a-string](https://github.com/Nagaprasad13/leetcode/tree/master/2390-removing-stars-from-a-string) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Nagaprasad13/leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
@@ -443,6 +445,7 @@ problems solved in leetcode
 | [0950-reveal-cards-in-increasing-order](https://github.com/Nagaprasad13/leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Nagaprasad13/leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Nagaprasad13/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Nagaprasad13/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Data Stream
 |  |
 | ------- |
