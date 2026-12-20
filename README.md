@@ -83,6 +83,7 @@ problems solved in leetcode
 | [0647-palindromic-substrings](https://github.com/Nagaprasad13/leetcode/tree/master/0647-palindromic-substrings) |
 | [0678-valid-parenthesis-string](https://github.com/Nagaprasad13/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0907-sum-of-subarray-minimums](https://github.com/Nagaprasad13/leetcode/tree/master/0907-sum-of-subarray-minimums) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Nagaprasad13/leetcode/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [2420-find-all-good-indices](https://github.com/Nagaprasad13/leetcode/tree/master/2420-find-all-good-indices) |
 ## Manacher
 |  |
@@ -156,6 +157,7 @@ problems solved in leetcode
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Nagaprasad13/leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Nagaprasad13/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Nagaprasad13/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Nagaprasad13/leetcode/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1539-kth-missing-positive-number](https://github.com/Nagaprasad13/leetcode/tree/master/1539-kth-missing-positive-number) |
 | [1695-maximum-erasure-value](https://github.com/Nagaprasad13/leetcode/tree/master/1695-maximum-erasure-value) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Nagaprasad13/leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -273,6 +275,7 @@ problems solved in leetcode
 | [1029-two-city-scheduling](https://github.com/Nagaprasad13/leetcode/tree/master/1029-two-city-scheduling) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/Nagaprasad13/leetcode/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1323-maximum-69-number](https://github.com/Nagaprasad13/leetcode/tree/master/1323-maximum-69-number) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Nagaprasad13/leetcode/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1827-minimum-operations-to-make-the-array-increasing](https://github.com/Nagaprasad13/leetcode/tree/master/1827-minimum-operations-to-make-the-array-increasing) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/Nagaprasad13/leetcode/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/Nagaprasad13/leetcode/tree/master/1996-the-number-of-weak-characters-in-the-game) |
@@ -378,6 +381,7 @@ problems solved in leetcode
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Nagaprasad13/leetcode/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1249-minimum-remove-to-make-valid-parentheses](https://github.com/Nagaprasad13/leetcode/tree/master/1249-minimum-remove-to-make-valid-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Nagaprasad13/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Nagaprasad13/leetcode/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Nagaprasad13/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Nagaprasad13/leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/Nagaprasad13/leetcode/tree/master/1996-the-number-of-weak-characters-in-the-game) |
@@ -421,6 +425,7 @@ problems solved in leetcode
 | [0901-online-stock-span](https://github.com/Nagaprasad13/leetcode/tree/master/0901-online-stock-span) |
 | [0907-sum-of-subarray-minimums](https://github.com/Nagaprasad13/leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Nagaprasad13/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array](https://github.com/Nagaprasad13/leetcode/tree/master/1526-minimum-number-of-increments-on-subarrays-to-form-a-target-array) |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/Nagaprasad13/leetcode/tree/master/1996-the-number-of-weak-characters-in-the-game) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Nagaprasad13/leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 ## Floyd's Cycle Finding Algorithm
