@@ -70,6 +70,7 @@ problems solved in leetcode
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Nagaprasad13/leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [2938-separate-black-and-white-balls](https://github.com/Nagaprasad13/leetcode/tree/master/2938-separate-black-and-white-balls) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Nagaprasad13/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3746-minimum-string-length-after-balanced-removals](https://github.com/Nagaprasad13/leetcode/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Nagaprasad13/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -218,6 +219,7 @@ problems solved in leetcode
 |  |
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/Nagaprasad13/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
+| [3746-minimum-string-length-after-balanced-removals](https://github.com/Nagaprasad13/leetcode/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -396,6 +398,7 @@ problems solved in leetcode
 | [2487-remove-nodes-from-linked-list](https://github.com/Nagaprasad13/leetcode/tree/master/2487-remove-nodes-from-linked-list) |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Nagaprasad13/leetcode/tree/master/2696-minimum-string-length-after-removing-substrings) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Nagaprasad13/leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3746-minimum-string-length-after-balanced-removals](https://github.com/Nagaprasad13/leetcode/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
