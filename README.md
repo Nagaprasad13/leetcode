@@ -26,6 +26,7 @@ problems solved in leetcode
 | [0942-di-string-match](https://github.com/Nagaprasad13/leetcode/tree/master/0942-di-string-match) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Nagaprasad13/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Nagaprasad13/leetcode/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
+| [2071-maximum-number-of-tasks-you-can-assign](https://github.com/Nagaprasad13/leetcode/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Nagaprasad13/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2105-watering-plants-ii](https://github.com/Nagaprasad13/leetcode/tree/master/2105-watering-plants-ii) |
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Nagaprasad13/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
@@ -172,6 +173,7 @@ problems solved in leetcode
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Nagaprasad13/leetcode/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Nagaprasad13/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/Nagaprasad13/leetcode/tree/master/1996-the-number-of-weak-characters-in-the-game) |
+| [2071-maximum-number-of-tasks-you-can-assign](https://github.com/Nagaprasad13/leetcode/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Nagaprasad13/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2090-k-radius-subarray-averages](https://github.com/Nagaprasad13/leetcode/tree/master/2090-k-radius-subarray-averages) |
 | [2105-watering-plants-ii](https://github.com/Nagaprasad13/leetcode/tree/master/2105-watering-plants-ii) |
@@ -243,6 +245,7 @@ problems solved in leetcode
 | [0950-reveal-cards-in-increasing-order](https://github.com/Nagaprasad13/leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1029-two-city-scheduling](https://github.com/Nagaprasad13/leetcode/tree/master/1029-two-city-scheduling) |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/Nagaprasad13/leetcode/tree/master/1996-the-number-of-weak-characters-in-the-game) |
+| [2071-maximum-number-of-tasks-you-can-assign](https://github.com/Nagaprasad13/leetcode/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
 | [2126-destroying-asteroids](https://github.com/Nagaprasad13/leetcode/tree/master/2126-destroying-asteroids) |
 | [2747-count-zero-request-servers](https://github.com/Nagaprasad13/leetcode/tree/master/2747-count-zero-request-servers) |
 ## Merge Sort
@@ -263,6 +266,7 @@ problems solved in leetcode
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Nagaprasad13/leetcode/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Nagaprasad13/leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1539-kth-missing-positive-number](https://github.com/Nagaprasad13/leetcode/tree/master/1539-kth-missing-positive-number) |
+| [2071-maximum-number-of-tasks-you-can-assign](https://github.com/Nagaprasad13/leetcode/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
 ## Greedy
 |  |
 | ------- |
@@ -288,6 +292,7 @@ problems solved in leetcode
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/Nagaprasad13/leetcode/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [1974-minimum-time-to-type-word-using-special-typewriter](https://github.com/Nagaprasad13/leetcode/tree/master/1974-minimum-time-to-type-word-using-special-typewriter) |
 | [1996-the-number-of-weak-characters-in-the-game](https://github.com/Nagaprasad13/leetcode/tree/master/1996-the-number-of-weak-characters-in-the-game) |
+| [2071-maximum-number-of-tasks-you-can-assign](https://github.com/Nagaprasad13/leetcode/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/Nagaprasad13/leetcode/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
 | [2126-destroying-asteroids](https://github.com/Nagaprasad13/leetcode/tree/master/2126-destroying-asteroids) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/Nagaprasad13/leetcode/tree/master/2224-minimum-number-of-operations-to-convert-time) |
@@ -468,6 +473,7 @@ problems solved in leetcode
 | [0950-reveal-cards-in-increasing-order](https://github.com/Nagaprasad13/leetcode/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Nagaprasad13/leetcode/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Nagaprasad13/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2071-maximum-number-of-tasks-you-can-assign](https://github.com/Nagaprasad13/leetcode/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Nagaprasad13/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Data Stream
 |  |
@@ -511,6 +517,7 @@ problems solved in leetcode
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/Nagaprasad13/leetcode/tree/master/0239-sliding-window-maximum) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Nagaprasad13/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
+| [2071-maximum-number-of-tasks-you-can-assign](https://github.com/Nagaprasad13/leetcode/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
 ## Pigeonhole Principle
 |  |
 | ------- |
