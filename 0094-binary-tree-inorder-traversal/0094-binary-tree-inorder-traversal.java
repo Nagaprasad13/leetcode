@@ -16,15 +16,20 @@
 class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
         List<Integer> ans=new ArrayList<>();
-        traversal(ans,root);
-        return ans;
-    }
-    public static void traversal(List<Integer> ans,TreeNode curr){
-        if(curr==null){
-            return;
+        if(root==null){
+            return ans;
         }
-        traversal(ans,curr.left);
-        ans.add(curr.val);
-        traversal(ans,curr.right);
+        TreeNode curr=root;
+        Stack<TreeNode> st=new Stack<>();
+        while(!st.isEmpty()||curr!=null){
+            while(curr!=null){
+                st.push(curr);
+                curr=curr.left;
+            }
+            curr=st.pop();//not null because it is already checked previously
+            ans.add(curr.val);
+            curr=curr.right;//this is checked whether it is null or not in next iteration..
+        }
+        return ans;
     }
 }
