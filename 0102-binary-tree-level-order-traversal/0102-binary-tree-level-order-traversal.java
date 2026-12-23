@@ -23,19 +23,16 @@ class Solution {
         q.offer(root);
         while(!q.isEmpty()){
             List<Integer> inside=new ArrayList<>();
-            Deque<TreeNode> tmp=new ArrayDeque<>();
-            while(!q.isEmpty()){
+            int n=q.size();
+            for(int i=0;i<n;i++){
                 TreeNode curr=q.poll();
                 inside.add(curr.val);
                 if(curr.left!=null){
-                    tmp.offer(curr.left);
+                    q.offer(curr.left);
                 }
                 if(curr.right!=null){
-                    tmp.offer(curr.right);
+                    q.offer(curr.right);
                 }
-            }
-            while(!tmp.isEmpty()){
-                q.offer(tmp.poll());
             }
             ans.add(inside);
         }
