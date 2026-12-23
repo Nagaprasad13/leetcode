@@ -21,21 +21,22 @@ class Solution {
         }
         Deque<TreeNode> q=new ArrayDeque<>();
         q.offer(root);
-        int n=q.size();
         while(!q.isEmpty()){
             List<Integer> inside=new ArrayList<>();
-            while(n!=0){
+            Deque<TreeNode> tmp=new ArrayDeque<>();
+            while(!q.isEmpty()){
                 TreeNode curr=q.poll();
                 inside.add(curr.val);
                 if(curr.left!=null){
-                    q.offer(curr.left);
+                    tmp.offer(curr.left);
                 }
                 if(curr.right!=null){
-                    q.offer(curr.right);
+                    tmp.offer(curr.right);
                 }
-                n--;
             }
-            n=q.size();
+            while(!tmp.isEmpty()){
+                q.offer(tmp.poll());
+            }
             ans.add(inside);
         }
         return ans;
