@@ -24,12 +24,13 @@ class Solution {
         s1.push(root);
         while(!s1.isEmpty()){
             TreeNode curr=s1.pop();
-            if(curr==null){//null there is no child
-                continue;
-            }
             s2.push(curr);//saving curr root, since it is stack root in last
-            s1.push(curr.left);
-            s1.push(curr.right);//add child node and see for left/right node
+            if(curr.left!=null){
+                s1.push(curr.left);
+            }
+            if(curr.right!=null){
+                s1.push(curr.right);//add child node and see for left/right node
+            }
         }
         while(!s2.isEmpty()){
             ans.add(s2.pop().val);
