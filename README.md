@@ -187,6 +187,7 @@ problems solved in leetcode
 | [2747-count-zero-request-servers](https://github.com/Nagaprasad13/leetcode/tree/master/2747-count-zero-request-servers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Nagaprasad13/leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/Nagaprasad13/leetcode/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/Nagaprasad13/leetcode/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Nagaprasad13/leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Hash Table
 |  |
@@ -478,6 +479,7 @@ problems solved in leetcode
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Nagaprasad13/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2071-maximum-number-of-tasks-you-can-assign](https://github.com/Nagaprasad13/leetcode/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Nagaprasad13/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/Nagaprasad13/leetcode/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 ## Data Stream
 |  |
 | ------- |
@@ -524,6 +526,7 @@ problems solved in leetcode
 | [0918-maximum-sum-circular-subarray](https://github.com/Nagaprasad13/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 | [1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit](https://github.com/Nagaprasad13/leetcode/tree/master/1438-longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit) |
 | [2071-maximum-number-of-tasks-you-can-assign](https://github.com/Nagaprasad13/leetcode/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
+| [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/Nagaprasad13/leetcode/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 ## Pigeonhole Principle
 |  |
 | ------- |
