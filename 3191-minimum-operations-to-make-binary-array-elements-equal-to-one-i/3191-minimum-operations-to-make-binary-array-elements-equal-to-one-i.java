@@ -30,7 +30,7 @@ class Solution {
                 q.poll();
             } 
         }
-        System.out.println(q);
+        //System.out.println(q);
         return times;
     }
 }
