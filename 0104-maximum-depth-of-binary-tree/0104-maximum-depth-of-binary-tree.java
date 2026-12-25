@@ -14,14 +14,22 @@
  * }
  */
 class Solution {
+    int maxDepth=0;
     public int maxDepth(TreeNode root) {
-        int depth=traverse(root);
-        return depth-1;
-    }
-    public static int traverse(TreeNode curr){
-        if(curr==null){
-            return 1;
+        if(root==null){
+            return 0;
         }
-        return Math.max(traverse(curr.left),traverse(curr.right))+1;
+        traverse(root,1);//traversing level by level
+        return maxDepth;//top down approach
+    }
+    public void traverse(TreeNode curr,int depth){
+    
+        maxDepth=Math.max(maxDepth,depth);
+        if(curr.left!=null){
+            traverse(curr.left,depth+1);
+        }
+        if(curr.right!=null){
+            traverse(curr.right,depth+1);
+        }
     }
 }
