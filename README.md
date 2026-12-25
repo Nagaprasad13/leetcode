@@ -185,6 +185,7 @@ problems solved in leetcode
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/Nagaprasad13/leetcode/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/Nagaprasad13/leetcode/tree/master/2656-maximum-sum-with-exactly-k-elements) |
 | [2747-count-zero-request-servers](https://github.com/Nagaprasad13/leetcode/tree/master/2747-count-zero-request-servers) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Nagaprasad13/leetcode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Nagaprasad13/leetcode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/Nagaprasad13/leetcode/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
 | [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/Nagaprasad13/leetcode/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
@@ -221,6 +222,7 @@ problems solved in leetcode
 | [2090-k-radius-subarray-averages](https://github.com/Nagaprasad13/leetcode/tree/master/2090-k-radius-subarray-averages) |
 | [2401-longest-nice-subarray](https://github.com/Nagaprasad13/leetcode/tree/master/2401-longest-nice-subarray) |
 | [2747-count-zero-request-servers](https://github.com/Nagaprasad13/leetcode/tree/master/2747-count-zero-request-servers) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Nagaprasad13/leetcode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3795-minimum-subarray-length-with-distinct-sum-at-least-k](https://github.com/Nagaprasad13/leetcode/tree/master/3795-minimum-subarray-length-with-distinct-sum-at-least-k) |
 ## Counting
 |  |
@@ -345,6 +347,7 @@ problems solved in leetcode
 | [0713-subarray-product-less-than-k](https://github.com/Nagaprasad13/leetcode/tree/master/0713-subarray-product-less-than-k) |
 | [2256-minimum-average-difference](https://github.com/Nagaprasad13/leetcode/tree/master/2256-minimum-average-difference) |
 | [2420-find-all-good-indices](https://github.com/Nagaprasad13/leetcode/tree/master/2420-find-all-good-indices) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Nagaprasad13/leetcode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Simulation
 |  |
 | ------- |
@@ -479,6 +482,7 @@ problems solved in leetcode
 | [1823-find-the-winner-of-the-circular-game](https://github.com/Nagaprasad13/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2071-maximum-number-of-tasks-you-can-assign](https://github.com/Nagaprasad13/leetcode/tree/master/2071-maximum-number-of-tasks-you-can-assign) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Nagaprasad13/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Nagaprasad13/leetcode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [3835-count-subarrays-with-cost-less-than-or-equal-to-k](https://github.com/Nagaprasad13/leetcode/tree/master/3835-count-subarrays-with-cost-less-than-or-equal-to-k) |
 ## Data Stream
 |  |
@@ -513,6 +517,7 @@ problems solved in leetcode
 | [0078-subsets](https://github.com/Nagaprasad13/leetcode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Nagaprasad13/leetcode/tree/master/0090-subsets-ii) |
 | [2401-longest-nice-subarray](https://github.com/Nagaprasad13/leetcode/tree/master/2401-longest-nice-subarray) |
+| [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Nagaprasad13/leetcode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
