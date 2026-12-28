@@ -14,28 +14,18 @@
  * }
  */
 class Solution {
-    boolean ans=false;
     public boolean hasPathSum(TreeNode root, int targetSum) {
-        if(root==null){
+        return traverse(root,targetSum);
+    }
+    public boolean traverse(TreeNode curr,int target){
+        if(curr==null){
             return false;
         }
-        int sum=0;
-        traverse(root,sum,targetSum); 
-        return ans;   
-    }
-    public void traverse(TreeNode curr,int sum,int target){
-        sum+=curr.val;
-        //System.out.println(sum);
-        if(curr.left==null&&curr.right==null){
-            if(sum==target){
-                ans=ans||true;
-            }
+        if(curr.val==target&&curr.right==null&&curr.left==null){
+            return true;
         }
-        if(curr.left!=null){
-            traverse(curr.left,sum,target);
-        }
-        if(curr.right!=null){
-            traverse(curr.right,sum,target);
-        }
+        boolean left=traverse(curr.left,target-curr.val);
+        boolean right=traverse(curr.right,target-curr.val);
+        return left||right;
     }
 }
