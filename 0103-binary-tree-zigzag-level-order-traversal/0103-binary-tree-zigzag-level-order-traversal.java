@@ -16,31 +16,23 @@
 class Solution {
     public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
         List<List<Integer>> ans=new ArrayList<>();
-        if(root==null){
-            return ans;
-        }
-        Deque<TreeNode> q=new ArrayDeque<>();
-        q.offer(root);
-        int level=0;
-        while(!q.isEmpty()){
-            int n=q.size();
-            List<Integer> inside=new ArrayList<>();
-            for(int i=0;i<n;i++){
-                TreeNode cur=q.poll();
-                inside.add(cur.val);
-                if(cur.left!=null){
-                    q.offer(cur.left);
-                }
-                if(cur.right!=null){
-                    q.offer(cur.right);
-                }
-            }
-            if(level%2!=0){
-                Collections.reverse(inside);
-            }
-            ans.add(inside);
-            level++;
-        }
+        levelOrder(root,ans,0);
         return ans;
+    }
+    public void levelOrder(TreeNode curr,List<List<Integer>> ans,int level){
+        if(curr==null){
+            return;
+        }
+        if(ans.size()<=level){
+            ans.add(new ArrayList<>());
+        }
+        if(level%2==0){
+            ans.get(level).add(curr.val);
+        }
+        if(level%2!=0){
+            ans.get(level).add(0,curr.val);
+        }
+        levelOrder(curr.left,ans,level+1);
+        levelOrder(curr.right,ans,level+1);
     }
 }
