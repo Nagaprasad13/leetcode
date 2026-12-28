@@ -15,17 +15,16 @@
  */
 class Solution {
     public boolean hasPathSum(TreeNode root, int targetSum) {
-        return traverse(root,targetSum);
-    }
-    public boolean traverse(TreeNode curr,int target){
-        if(curr==null){
+        if(root==null){
             return false;
         }
-        if(curr.val==target&&curr.right==null&&curr.left==null){
-            return true;
+        if(root.left==null&&root.right==null){
+            if(targetSum==root.val){
+                return true;
+            }
         }
-        boolean left=traverse(curr.left,target-curr.val);
-        boolean right=traverse(curr.right,target-curr.val);
+        boolean left=hasPathSum(root.left,targetSum-root.val);
+        boolean right=hasPathSum(root.right,targetSum-root.val);
         return left||right;
     }
 }
