@@ -45,6 +45,7 @@ problems solved in leetcode
 | [0394-decode-string](https://github.com/Nagaprasad13/leetcode/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Nagaprasad13/leetcode/tree/master/0402-remove-k-digits) |
 | [0443-string-compression](https://github.com/Nagaprasad13/leetcode/tree/master/0443-string-compression) |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nagaprasad13/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0500-keyboard-row](https://github.com/Nagaprasad13/leetcode/tree/master/0500-keyboard-row) |
 | [0556-next-greater-element-iii](https://github.com/Nagaprasad13/leetcode/tree/master/0556-next-greater-element-iii) |
 | [0567-permutation-in-string](https://github.com/Nagaprasad13/leetcode/tree/master/0567-permutation-in-string) |
@@ -463,6 +464,7 @@ problems solved in leetcode
 | [0155-min-stack](https://github.com/Nagaprasad13/leetcode/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/Nagaprasad13/leetcode/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/Nagaprasad13/leetcode/tree/master/0232-implement-queue-using-stacks) |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nagaprasad13/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0622-design-circular-queue](https://github.com/Nagaprasad13/leetcode/tree/master/0622-design-circular-queue) |
 | [0901-online-stock-span](https://github.com/Nagaprasad13/leetcode/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/Nagaprasad13/leetcode/tree/master/0933-number-of-recent-calls) |
@@ -502,6 +504,7 @@ problems solved in leetcode
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/Nagaprasad13/leetcode/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Nagaprasad13/leetcode/tree/master/0112-path-sum) |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nagaprasad13/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0994-rotting-oranges](https://github.com/Nagaprasad13/leetcode/tree/master/0994-rotting-oranges) |
 ## Range Minimum/Maximum Query
 |  |
@@ -559,6 +562,7 @@ problems solved in leetcode
 | [0144-binary-tree-preorder-traversal](https://github.com/Nagaprasad13/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Nagaprasad13/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nagaprasad13/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0572-subtree-of-another-tree) |
 ## Depth-First Search
@@ -572,6 +576,7 @@ problems solved in leetcode
 | [0144-binary-tree-preorder-traversal](https://github.com/Nagaprasad13/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Nagaprasad13/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nagaprasad13/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0572-subtree-of-another-tree) |
 ## Binary Tree
@@ -587,6 +592,7 @@ problems solved in leetcode
 | [0144-binary-tree-preorder-traversal](https://github.com/Nagaprasad13/leetcode/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Nagaprasad13/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nagaprasad13/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0543-diameter-of-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0572-subtree-of-another-tree) |
 ## DP on Trees
@@ -609,4 +615,8 @@ problems solved in leetcode
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0449-serialize-and-deserialize-bst](https://github.com/Nagaprasad13/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 <!---LeetCode Topics End-->
