@@ -505,6 +505,7 @@ problems solved in leetcode
 | [0104-maximum-depth-of-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Nagaprasad13/leetcode/tree/master/0112-path-sum) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Nagaprasad13/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
+| [0513-find-bottom-left-tree-value](https://github.com/Nagaprasad13/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0994-rotting-oranges](https://github.com/Nagaprasad13/leetcode/tree/master/0994-rotting-oranges) |
 ## Range Minimum/Maximum Query
 |  |
@@ -563,6 +564,7 @@ problems solved in leetcode
 | [0145-binary-tree-postorder-traversal](https://github.com/Nagaprasad13/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Nagaprasad13/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
+| [0513-find-bottom-left-tree-value](https://github.com/Nagaprasad13/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0572-subtree-of-another-tree) |
 ## Depth-First Search
@@ -577,6 +579,7 @@ problems solved in leetcode
 | [0145-binary-tree-postorder-traversal](https://github.com/Nagaprasad13/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Nagaprasad13/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
+| [0513-find-bottom-left-tree-value](https://github.com/Nagaprasad13/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0572-subtree-of-another-tree) |
 ## Binary Tree
@@ -593,6 +596,7 @@ problems solved in leetcode
 | [0145-binary-tree-postorder-traversal](https://github.com/Nagaprasad13/leetcode/tree/master/0145-binary-tree-postorder-traversal) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0449-serialize-and-deserialize-bst](https://github.com/Nagaprasad13/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
+| [0513-find-bottom-left-tree-value](https://github.com/Nagaprasad13/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0572-subtree-of-another-tree) |
 ## DP on Trees
