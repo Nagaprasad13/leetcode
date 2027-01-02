@@ -508,6 +508,7 @@ problems solved in leetcode
 | [0449-serialize-and-deserialize-bst](https://github.com/Nagaprasad13/leetcode/tree/master/0449-serialize-and-deserialize-bst) |
 | [0513-find-bottom-left-tree-value](https://github.com/Nagaprasad13/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0994-rotting-oranges](https://github.com/Nagaprasad13/leetcode/tree/master/0994-rotting-oranges) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1609-even-odd-tree](https://github.com/Nagaprasad13/leetcode/tree/master/1609-even-odd-tree) |
 ## Range Minimum/Maximum Query
 |  |
@@ -571,6 +572,7 @@ problems solved in leetcode
 | [0513-find-bottom-left-tree-value](https://github.com/Nagaprasad13/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0572-subtree-of-another-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1609-even-odd-tree](https://github.com/Nagaprasad13/leetcode/tree/master/1609-even-odd-tree) |
 ## Depth-First Search
 |  |
@@ -589,6 +591,7 @@ problems solved in leetcode
 | [0513-find-bottom-left-tree-value](https://github.com/Nagaprasad13/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0572-subtree-of-another-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -608,6 +611,7 @@ problems solved in leetcode
 | [0513-find-bottom-left-tree-value](https://github.com/Nagaprasad13/leetcode/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/Nagaprasad13/leetcode/tree/master/0572-subtree-of-another-tree) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Nagaprasad13/leetcode/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1609-even-odd-tree](https://github.com/Nagaprasad13/leetcode/tree/master/1609-even-odd-tree) |
 ## DP on Trees
 |  |
